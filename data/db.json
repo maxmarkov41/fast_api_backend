@@ -1,0 +1,117 @@
+{
+    "product_ctr": 7,
+    "category_ctr": 4,
+    "categories": {
+        "1": {
+            "name": "Electronics",
+            "description": "Computers, phones, and accessories."
+        },
+        "2": {
+            "name": "Apparel",
+            "description": "Clothing, shoes, and wearable items."
+        },
+        "3": {
+            "name": "Books",
+            "description": "Fiction, non-fiction, and educational materials."
+        },
+        "4": {
+            "name": "Shampoo",
+            "description": "Shampoo"
+        }
+    },
+    "products": {
+        "1": {
+            "name": "Wireless Noise-Canceling Headphones",
+            "description": "Over-ear headphones with 30-hour battery life.",
+            "price": 199.99,
+            "category_id": 1
+        },
+        "2": {
+            "name": "Mechanical Keyboard",
+            "description": "RGB backlit keyboard with tactile switches.",
+            "price": 89.5,
+            "category_id": "1"
+        },
+        "3": {
+            "name": "Cotton Graphic T-Shirt",
+            "description": "100% organic cotton, unisex fit.",
+            "price": 24.0,
+            "category_id": "2"
+        },
+        "5": {
+            "name": "Electrical Engineering",
+            "description": "Book",
+            "price": 100.0,
+            "category_id": "3"
+        },
+        "6": {
+            "name": "Mechanical Engineering",
+            "description": "Book",
+            "price": 100.0,
+            "category_id": "3"
+        },
+        "7": {
+            "name": "Chemical Engineering",
+            "description": "Book",
+            "price": 100.0,
+            "category_id": "3"
+        }
+    },
+    "cart": {
+        "2": 1,
+        "4": 2
+    },
+    "orders": {
+        "550e8400-e29b-41d4-a716-446655440000": {
+            "total_amount": 223.99,
+            "items": [
+                {
+                    "id": "1",
+                    "name": "Wireless Noise-Canceling Headphones",
+                    "quantity": 1,
+                    "subtotal": 199.99
+                },
+                {
+                    "id": "3",
+                    "name": "Cotton Graphic T-Shirt",
+                    "quantity": 1,
+                    "subtotal": 24.0
+                }
+            ]
+        },
+        "7ae3b5bc-a63b-42b7-89f1-5a566c5abba2": {
+            "items": [
+                {
+                    "id": "5",
+                    "qty": 1,
+                    "subtotal": 100.0,
+                    "name": "Electrical Engineering"
+                },
+                {
+                    "id": "6",
+                    "qty": 1,
+                    "subtotal": 100.0,
+                    "name": "Mechanical Engineering"
+                }
+            ],
+            "total_amount": 200.0
+        },
+        "6725ac24-60ce-4cf5-ba16-937c402dc386": {
+            "items": [
+                {
+                    "id": "5",
+                    "qty": 1,
+                    "subtotal": 100.0,
+                    "name": "Electrical Engineering"
+                },
+                {
+                    "id": "6",
+                    "qty": 1,
+                    "subtotal": 100.0,
+                    "name": "Mechanical Engineering"
+                }
+            ],
+            "total_amount": 200.0
+        }
+    }
+}
